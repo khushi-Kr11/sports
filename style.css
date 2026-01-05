@@ -1,0 +1,186 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f4f4;
+    line-height: 1.6;
+}
+
+header {
+    background: #1e7c4f;
+    color: white;
+    padding: 15px 20px;
+}
+
+header h1 {
+    text-align: center;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 8px 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+    background: white;
+}
+
+h2 {
+    color: #1e7c4f;
+    margin-bo* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Body */
+body {
+    background: #f2f6f5;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background: #157347;
+    color: white;
+    padding: 15px;
+}
+
+header h1 {
+    text-align: center;
+    font-size: 2rem;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 8px 15px;
+    font-size: 1rem;
+}
+
+nav a:hover {
+    background: white;
+    color: #157347;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+/* Main Container */
+.container {
+    max-width: 1100px;
+    margin: 20px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 8px;
+}
+
+/* Headings */
+h2 {
+    color: #157347;
+    margin-bottom: 15px;
+}
+
+/* Sports Grid */
+.sports-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.sports-box {
+    background: #e8f5ee;
+    padding: 20px;
+    text-align: center;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+/* Members */
+.members-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.member-card {
+    flex: 1 1 200px;
+    background: #e8f5ee;
+    padding: 15px;
+    border-radius: 6px;
+}
+
+/* Contact */
+.contact-box p {
+    margin: 10px 0;
+}
+
+/* Footer */
+footer {
+    background: #157347;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    margin-top: 20px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 1.5rem;
+    }
+
+    nav a {
+        font-size: 0.9rem;
+    }
+
+    .container {
+        margin: 10px;
+        padding: 15px;
+    }
+}
+ttom: 10px;
+}
+
+footer {
+    background: #1e7c4f;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+    }
+}
